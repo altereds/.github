@@ -6,11 +6,17 @@ Deliver Ideas. Made with love in the Milky Way.
 
 [alter.red](https://alter.red)
 
-![Fictional satire](https://img.shields.io/badge/status-fictional_satire-7a004d?style=flat-square) ![Sleeves resleeved](https://img.shields.io/badge/sleeves_resleeved-2%2C481-e6007e?style=flat-square) ![Stacks backed up](https://img.shields.io/badge/stacks_backed_up-9%2C734-e6007e?style=flat-square) ![Needlecasts](https://img.shields.io/badge/needlecasts-1%2C337_completed-ff66c4?style=flat-square) ![Meth parties declined](https://img.shields.io/badge/meth_parties_declined-404-7a004d?style=flat-square) ![Envoys hired](https://img.shields.io/badge/envoys_hired-0-e6007e?style=flat-square) ![AI hotel bodies](https://img.shields.io/badge/AI_hotel_bodies-1-ff66c4?style=flat-square) ![Real deaths](https://img.shields.io/badge/real_deaths-0-e6007e?style=flat-square)
+![Fictional satire](https://img.shields.io/badge/status-fictional_satire-7a004d?style=for-the-badge) ![Sleeves resleeved](https://img.shields.io/badge/sleeves_resleeved-2%2C481-e6007e?style=for-the-badge) ![Stacks backed up](https://img.shields.io/badge/stacks_backed_up-9%2C734-e6007e?style=for-the-badge)
+
+![Needlecasts](https://img.shields.io/badge/needlecasts-1%2C337_completed-ff66c4?style=for-the-badge) ![Meth parties declined](https://img.shields.io/badge/meth_parties_declined-404-7a004d?style=for-the-badge) ![Envoys hired](https://img.shields.io/badge/envoys_hired-0-e6007e?style=for-the-badge)
+
+![AI hotel bodies](https://img.shields.io/badge/AI_hotel_bodies-1-ff66c4?style=for-the-badge) ![Real deaths](https://img.shields.io/badge/real_deaths-0-e6007e?style=for-the-badge)
 
 ## Sleeve streak
 
-Fictional sleeve streak, rendered live for the current sleeve. The organization username returns no streak user, so the card follows the owner sleeve, [@AlterRedDot](https://github.com/AlterRedDot). Magenta, obviously.
+Fictional sleeve streak, rendered live for the current sleeve.
+
+The organization username returns no streak user, so the card follows the owner sleeve, [@AlterRedDot](https://github.com/AlterRedDot). Magenta, obviously.
 
 <a href="https://github.com/AlterRedDot">
   <picture>
@@ -22,19 +28,21 @@ Fictional sleeve streak, rendered live for the current sleeve. The organization 
 
 ## Sleeve telemetry
 
-Fictional satire. Every number, chart, badge, and table below invented. No Meth, Envoy, stack, sleeve, needlecast, clone, AI hotel, or interstellar deployment exists behind ALTER.
+Fictional satire. Every number, chart, badge, and table below invented.
+
+No Meth, Envoy, stack, sleeve, needlecast, clone, AI hotel, or interstellar deployment exists behind ALTER.
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "xyChart": {"backgroundColor": "#ffffff", "titleColor": "#1a1a1a", "xAxisLabelColor": "#333333", "xAxisTitleColor": "#333333", "xAxisTickColor": "#e6007e", "xAxisLineColor": "#e6007e", "yAxisLabelColor": "#333333", "yAxisTitleColor": "#333333", "yAxisTickColor": "#e6007e", "yAxisLineColor": "#e6007e", "plotColorPalette": "#e6007e"}}}}%%
 xychart-beta
     title "Sleeve telemetry (fictional)"
-    x-axis ["Sleeves resleeved", "Stacks backed up", "Needlecasts completed", "Meetings survived", "Bugs resleeved as features"]
+    x-axis ["Sleeves", "Stacks", "Needlecasts", "Meetings", "Bugs"]
     y-axis "Count" 0 --> 20000
     bar [2481, 9734, 1337, 18902, 666]
 ```
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#ff66c4", "pie3": "#7a004d", "pie4": "#ffb3e0", "pieTitleTextColor": "#e6007e", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#e6007e", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#ff66c4", "pie3": "#7a004d", "pieTitleTextColor": "#e6007e", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#e6007e", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
 pie showData
     title Needlecast outcomes (fictional)
     "Completed" : 1337
@@ -42,7 +50,7 @@ pie showData
 ```
 
 | Metric | Count |
-| --- | ---: |
+| :---: | :---: |
 | Sleeves resleeved | 2,481 |
 | Cortical stacks backed up | 9,734 |
 | Real deaths avoided | 0 |
@@ -78,7 +86,7 @@ xychart-beta
 ```
 
 | Ledger entry | Count | Note |
-| --- | ---: | --- |
+| :---: | :---: | :---: |
 | Stacks polished | 9,734 | Imaginary cloth |
 | Stacks dropped | 0 | Imaginary gravity |
 | Needlecasts queued | 42 | Waiting for fictional bandwidth |
@@ -100,16 +108,16 @@ quadrantChart
     quadrant-2 Keep close
     quadrant-3 Avoid politely
     quadrant-4 Watch from orbit
-    Meth party: [0.92, 0.18]
-    Envoy impersonator: [0.78, 0.42]
+    Meth: [0.88, 0.18]
+    Envoy: [0.74, 0.42]
     Hotel AI: [0.35, 0.81]
-    Clone birthday: [0.55, 0.66]
-    Meeting sleeve: [0.68, 0.30]
-    Quiet stack backup: [0.15, 0.95]
+    Clone: [0.55, 0.66]
+    Meeting: [0.68, 0.30]
+    Backup: [0.15, 0.95]
 ```
 
 | Guest | Invited | Arrived | Left politely |
-| --- | ---: | ---: | ---: |
+| :---: | :---: | :---: | :---: |
 | Meths | 404 | 0 | 404 |
 | Envoys | 0 | 7 | 7 |
 | Hotel AIs | 1 | 1 | 0 |
@@ -127,7 +135,7 @@ pie showData
 ```
 
 | Meeting or clone event | Count |
-| --- | ---: |
+| :---: | :---: |
 | Meetings with an agenda | 3 |
 | Meetings that became folklore | 18,899 |
 | Clone birthdays with cake | 12 |
@@ -142,39 +150,41 @@ pie showData
 journey
     title A fictional sleeve day
     section Wake
-      Find current sleeve: 3: ALTER
-      Check stack backup: 5: ALTER, Hotel AI
+      Find sleeve: 3: ALTER
+      Check backup: 5: ALTER, Hotel AI
     section Work
       Survive meeting: 2: ALTER
-      Decline Meth party: 4: ALTER
-      Spot Envoy impersonator: 3: ALTER, Clone
+      Decline Meth: 4: ALTER
+      Spot Envoy: 3: ALTER, Clone
     section Rest
-      Attend clone birthday: 5: ALTER, Clone
+      Clone birthday: 5: ALTER, Clone
       Needlecast home: 1: ALTER
 ```
 
 ## Sleeve operations timeline
 
+One fictional year, 2526. Storage history stays in the tables above: 250 years.
+
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#e6007e", "taskBkgColor": "#e6007e", "taskTextColor": "#ffffff", "taskTextLightColor": "#ffffff", "taskTextOutsideColor": "#e6007e", "activeTaskBkgColor": "#ff66c4", "activeTaskBorderColor": "#e6007e", "doneTaskBkgColor": "#7a004d", "doneTaskBorderColor": "#7a004d", "critBkgColor": "#e6007e", "critBorderColor": "#7a004d", "gridColor": "#f3c6e3", "sectionBkgColor": "#fff0f8", "altSectionBkgColor": "#ffffff", "sectionBkgColor2": "#ffe0f2", "todayLineColor": "#e6007e"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#e6007e", "taskBkgColor": "#e6007e", "taskTextColor": "#ffffff", "taskTextLightColor": "#ffffff", "taskTextOutsideColor": "#e6007e", "activeTaskBkgColor": "#ff66c4", "activeTaskBorderColor": "#e6007e", "doneTaskBkgColor": "#7a004d", "doneTaskBorderColor": "#7a004d", "gridColor": "#f3c6e3", "sectionBkgColor": "#fff0f8", "altSectionBkgColor": "#ffffff", "sectionBkgColor2": "#ffe0f2", "todayLineColor": "#e6007e"}}}%%
 gantt
-    title Fictional sleeve operations
+    title Fictional sleeve operations, 2526
     dateFormat YYYY-MM-DD
-    axisFormat %Y
+    axisFormat %b
     section Storage
-        Years in storage          :done, storage, 2276-01-01, 2526-01-01
-        Clone birthdays           :active, clones, 2501-01-01, 2526-01-01
+        Storage audit (250 years) :done, storage, 2526-01-01, 60d
+        Clone birthdays           :active, clones, 2526-02-01, 120d
     section Operations
-        Needlecast window         :needle, 2526-01-02, 30d
-        Uprising postponed        :uprising, after needle, 90d
-        AI hotel residency        :hotel, 2526-02-01, 180d
-        Meeting marathon          :meetings, 2526-03-01, 365d
+        Needlecast window         :needle, 2526-03-01, 45d
+        Uprising postponed        :uprising, after needle, 60d
+        AI hotel residency        :hotel, 2526-04-01, 120d
+        Meeting marathon          :meetings, 2526-05-01, 150d
 ```
 
 ## Final fictional audit
 
 | Audit question | Answer |
-| --- | --- |
+| :---: | :---: |
 | Is any of this real? | No |
 | Are the charts magenta? | Yes |
 | Did a sleeve file this report? | Fictionally |
