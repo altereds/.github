@@ -12,14 +12,20 @@ Deliver Ideas. Made with love in the Milky Way.
 
 Fictional sleeve streak, rendered live for the current sleeve. The organization username returns no streak user, so the card follows the owner sleeve, [@AlterRedDot](https://github.com/AlterRedDot). Magenta, obviously.
 
-[![Fictional sleeve streak for AlterRedDot](https://github-readme-streak-stats.herokuapp.com/?user=AlterRedDot&background=FFF0F8&border=E6007E&stroke=FF66C4&ring=E6007E&fire=E6007E&currStreakNum=7A004D&sideNums=1A1A1A&currStreakLabel=E6007E&sideLabels=333333&dates=666666)](https://github.com/AlterRedDot)
+<a href="https://github.com/AlterRedDot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AlterRedDot&background=161616&border=E6007E&stroke=7A004D&ring=FF66C4&fire=FF66C4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF66C4&sideLabels=CCCCCC&dates=999999">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=AlterRedDot&background=FFF0F8&border=E6007E&stroke=FF66C4&ring=E6007E&fire=E6007E&currStreakNum=7A004D&sideNums=1A1A1A&currStreakLabel=E6007E&sideLabels=333333&dates=666666">
+    <img alt="Fictional sleeve streak for AlterRedDot" src="https://github-readme-streak-stats.herokuapp.com/?user=AlterRedDot&background=FFF0F8&border=E6007E&stroke=FF66C4&ring=E6007E&fire=E6007E&currStreakNum=7A004D&sideNums=1A1A1A&currStreakLabel=E6007E&sideLabels=333333&dates=666666">
+  </picture>
+</a>
 
 ## Sleeve telemetry
 
 Fictional satire. Every number, chart, badge, and table below invented. No Meth, Envoy, stack, sleeve, needlecast, clone, AI hotel, or interstellar deployment exists behind ALTER.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"xyChart": {"backgroundColor": "#ffffff", "titleColor": "#1a1a1a", "xAxisLabelColor": "#333333", "xAxisTitleColor": "#333333", "xAxisTickColor": "#e6007e", "xAxisLineColor": "#e6007e", "yAxisLabelColor": "#333333", "yAxisTitleColor": "#333333", "yAxisTickColor": "#e6007e", "yAxisLineColor": "#e6007e", "plotColorPalette": "#e6007e"}}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "xyChart": {"backgroundColor": "#ffffff", "titleColor": "#1a1a1a", "xAxisLabelColor": "#333333", "xAxisTitleColor": "#333333", "xAxisTickColor": "#e6007e", "xAxisLineColor": "#e6007e", "yAxisLabelColor": "#333333", "yAxisTitleColor": "#333333", "yAxisTickColor": "#e6007e", "yAxisLineColor": "#e6007e", "plotColorPalette": "#e6007e"}}}}%%
 xychart-beta
     title "Sleeve telemetry (fictional)"
     x-axis ["Sleeves resleeved", "Stacks backed up", "Needlecasts completed", "Meetings survived", "Bugs resleeved as features"]
@@ -28,7 +34,7 @@ xychart-beta
 ```
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#e6007e", "pie2": "#ff66c4", "pie3": "#7a004d", "pie4": "#ffb3e0", "pieTitleTextColor": "#1a1a1a", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#1a1a1a", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#ff66c4", "pie3": "#7a004d", "pie4": "#ffb3e0", "pieTitleTextColor": "#1a1a1a", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#1a1a1a", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
 pie showData
     title Needlecast outcomes (fictional)
     "Completed" : 1337
@@ -63,7 +69,7 @@ pie showData
 Still fictional. The line goes up because invented lines enjoy drama.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"xyChart": {"backgroundColor": "#ffffff", "titleColor": "#1a1a1a", "xAxisLabelColor": "#333333", "xAxisTitleColor": "#333333", "xAxisTickColor": "#e6007e", "xAxisLineColor": "#e6007e", "yAxisLabelColor": "#333333", "yAxisTitleColor": "#333333", "yAxisTickColor": "#e6007e", "yAxisLineColor": "#e6007e", "plotColorPalette": "#e6007e, #ff66c4"}}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "xyChart": {"backgroundColor": "#ffffff", "titleColor": "#1a1a1a", "xAxisLabelColor": "#333333", "xAxisTitleColor": "#333333", "xAxisTickColor": "#e6007e", "xAxisLineColor": "#e6007e", "yAxisLabelColor": "#333333", "yAxisTitleColor": "#333333", "yAxisTickColor": "#e6007e", "yAxisLineColor": "#e6007e", "plotColorPalette": "#e6007e, #ff66c4"}}}}%%
 xychart-beta
     title "Stack backups by fictional century"
     x-axis ["Century 1", "Century 2", "Century 3", "Century 4", "Century 5"]
@@ -85,7 +91,7 @@ xychart-beta
 A fictional field guide. Magenta marks the danger, the delight, and the decor.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"quadrant1Fill": "#ffe0f2", "quadrant2Fill": "#fff0f8", "quadrant3Fill": "#ffffff", "quadrant4Fill": "#ffd1eb", "quadrant1TextFill": "#7a004d", "quadrant2TextFill": "#7a004d", "quadrant3TextFill": "#7a004d", "quadrant4TextFill": "#7a004d", "quadrantPointFill": "#e6007e", "quadrantPointTextFill": "#1a1a1a", "quadrantXAxisTextFill": "#333333", "quadrantYAxisTextFill": "#333333", "quadrantTitleFill": "#1a1a1a"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "quadrant1Fill": "#ffe0f2", "quadrant2Fill": "#fff0f8", "quadrant3Fill": "#ffffff", "quadrant4Fill": "#ffd1eb", "quadrant1TextFill": "#7a004d", "quadrant2TextFill": "#7a004d", "quadrant3TextFill": "#7a004d", "quadrant4TextFill": "#7a004d", "quadrantPointFill": "#e6007e", "quadrantPointTextFill": "#1a1a1a", "quadrantXAxisTextFill": "#333333", "quadrantYAxisTextFill": "#333333", "quadrantTitleFill": "#1a1a1a"}}}%%
 quadrantChart
     title Meth and Envoy field map (fictional)
     x-axis Low drama --> High drama
@@ -113,7 +119,7 @@ quadrantChart
 ## Meetings and clones
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#e6007e", "pie2": "#7a004d", "pie3": "#ff66c4", "pieTitleTextColor": "#1a1a1a", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#1a1a1a", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#7a004d", "pie3": "#ff66c4", "pieTitleTextColor": "#1a1a1a", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#1a1a1a", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
 pie showData
     title Meeting outcomes (fictional)
     "Survived in one sleeve" : 1
@@ -132,7 +138,7 @@ pie showData
 ## A fictional sleeve day
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#ffe0f2", "primaryTextColor": "#1a1a1a", "primaryBorderColor": "#e6007e", "lineColor": "#e6007e", "secondaryColor": "#ff66c4", "tertiaryColor": "#fff0f8"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#1a1a1a", "primaryColor": "#ffe0f2", "primaryTextColor": "#1a1a1a", "primaryBorderColor": "#e6007e", "lineColor": "#e6007e", "secondaryColor": "#ff66c4", "tertiaryColor": "#fff0f8"}}}%%
 journey
     title A fictional sleeve day
     section Wake
@@ -150,7 +156,7 @@ journey
 ## Sleeve operations timeline
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"taskBkgColor": "#e6007e", "taskTextColor": "#ffffff", "taskTextLightColor": "#ffffff", "taskTextOutsideColor": "#1a1a1a", "activeTaskBkgColor": "#ff66c4", "activeTaskBorderColor": "#e6007e", "doneTaskBkgColor": "#7a004d", "doneTaskBorderColor": "#7a004d", "critBkgColor": "#e6007e", "critBorderColor": "#7a004d", "gridColor": "#f3c6e3", "sectionBkgColor": "#fff0f8", "altSectionBkgColor": "#ffffff", "sectionBkgColor2": "#ffe0f2", "todayLineColor": "#e6007e"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#1a1a1a", "taskBkgColor": "#e6007e", "taskTextColor": "#ffffff", "taskTextLightColor": "#ffffff", "taskTextOutsideColor": "#1a1a1a", "activeTaskBkgColor": "#ff66c4", "activeTaskBorderColor": "#e6007e", "doneTaskBkgColor": "#7a004d", "doneTaskBorderColor": "#7a004d", "critBkgColor": "#e6007e", "critBorderColor": "#7a004d", "gridColor": "#f3c6e3", "sectionBkgColor": "#fff0f8", "altSectionBkgColor": "#ffffff", "sectionBkgColor2": "#ffe0f2", "todayLineColor": "#e6007e"}}}%%
 gantt
     title Fictional sleeve operations
     dateFormat YYYY-MM-DD
