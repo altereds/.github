@@ -6,6 +6,12 @@ Deliver Ideas. Made with love in the Milky Way.
 
 ![Fictional satire](https://img.shields.io/badge/status-fictional_satire-7a004d?style=flat-square) ![Sleeves resleeved](https://img.shields.io/badge/sleeves_resleeved-2%2C481-e6007e?style=flat-square) ![Stacks backed up](https://img.shields.io/badge/stacks_backed_up-9%2C734-e6007e?style=flat-square) ![Needlecasts](https://img.shields.io/badge/needlecasts-1%2C337_completed-ff66c4?style=flat-square) ![Meth parties declined](https://img.shields.io/badge/meth_parties_declined-404-7a004d?style=flat-square) ![Envoys hired](https://img.shields.io/badge/envoys_hired-0-e6007e?style=flat-square) ![AI hotel bodies](https://img.shields.io/badge/AI_hotel_bodies-1-ff66c4?style=flat-square) ![Real deaths](https://img.shields.io/badge/real_deaths-0-e6007e?style=flat-square)
 
+## Sleeve streak
+
+Fictional sleeve streak, rendered live for the current sleeve. The organization username returns no streak user, so the card follows the owner sleeve, [@AlterRedDot](https://github.com/AlterRedDot). Magenta, obviously.
+
+[![Fictional sleeve streak for AlterRedDot](https://github-readme-streak-stats.herokuapp.com/?user=AlterRedDot&background=FFF0F8&border=E6007E&stroke=FF66C4&ring=E6007E&fire=E6007E&currStreakNum=7A004D&sideNums=1A1A1A&currStreakLabel=E6007E&sideLabels=333333&dates=666666)](https://github.com/AlterRedDot)
+
 ## Sleeve telemetry
 
 Fictional satire. Every number, chart, badge, and table below invented. No Meth, Envoy, stack, sleeve, needlecast, clone, AI hotel, or interstellar deployment exists behind ALTER.
