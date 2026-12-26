@@ -34,7 +34,7 @@ xychart-beta
 ```
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#ff66c4", "pie3": "#7a004d", "pie4": "#ffb3e0", "pieTitleTextColor": "#1a1a1a", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#1a1a1a", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#ff66c4", "pie3": "#7a004d", "pie4": "#ffb3e0", "pieTitleTextColor": "#e6007e", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#e6007e", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
 pie showData
     title Needlecast outcomes (fictional)
     "Completed" : 1337
@@ -91,7 +91,7 @@ xychart-beta
 A fictional field guide. Magenta marks the danger, the delight, and the decor.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "quadrant1Fill": "#ffe0f2", "quadrant2Fill": "#fff0f8", "quadrant3Fill": "#ffffff", "quadrant4Fill": "#ffd1eb", "quadrant1TextFill": "#7a004d", "quadrant2TextFill": "#7a004d", "quadrant3TextFill": "#7a004d", "quadrant4TextFill": "#7a004d", "quadrantPointFill": "#e6007e", "quadrantPointTextFill": "#1a1a1a", "quadrantXAxisTextFill": "#333333", "quadrantYAxisTextFill": "#333333", "quadrantTitleFill": "#1a1a1a"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "quadrant1Fill": "#ffe0f2", "quadrant2Fill": "#fff0f8", "quadrant3Fill": "#ffffff", "quadrant4Fill": "#ffd1eb", "quadrant1TextFill": "#7a004d", "quadrant2TextFill": "#7a004d", "quadrant3TextFill": "#7a004d", "quadrant4TextFill": "#7a004d", "quadrantPointFill": "#e6007e", "quadrantPointTextFill": "#1a1a1a", "quadrantXAxisTextFill": "#e6007e", "quadrantYAxisTextFill": "#e6007e", "quadrantTitleFill": "#e6007e"}}}%%
 quadrantChart
     title Meth and Envoy field map (fictional)
     x-axis Low drama --> High drama
@@ -119,7 +119,7 @@ quadrantChart
 ## Meetings and clones
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#7a004d", "pie3": "#ff66c4", "pieTitleTextColor": "#1a1a1a", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#1a1a1a", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "pie1": "#e6007e", "pie2": "#7a004d", "pie3": "#ff66c4", "pieTitleTextColor": "#e6007e", "pieSectionTextColor": "#ffffff", "pieLegendTextColor": "#e6007e", "pieStrokeColor": "#ffffff", "pieOuterStrokeWidth": "2px"}}}%%
 pie showData
     title Meeting outcomes (fictional)
     "Survived in one sleeve" : 1
@@ -138,7 +138,7 @@ pie showData
 ## A fictional sleeve day
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#1a1a1a", "primaryColor": "#ffe0f2", "primaryTextColor": "#1a1a1a", "primaryBorderColor": "#e6007e", "lineColor": "#e6007e", "secondaryColor": "#ff66c4", "tertiaryColor": "#fff0f8"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#e6007e", "primaryColor": "#ffe0f2", "primaryTextColor": "#1a1a1a", "primaryBorderColor": "#e6007e", "lineColor": "#e6007e", "secondaryColor": "#ff66c4", "tertiaryColor": "#fff0f8"}}}%%
 journey
     title A fictional sleeve day
     section Wake
@@ -156,7 +156,7 @@ journey
 ## Sleeve operations timeline
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#1a1a1a", "taskBkgColor": "#e6007e", "taskTextColor": "#ffffff", "taskTextLightColor": "#ffffff", "taskTextOutsideColor": "#1a1a1a", "activeTaskBkgColor": "#ff66c4", "activeTaskBorderColor": "#e6007e", "doneTaskBkgColor": "#7a004d", "doneTaskBorderColor": "#7a004d", "critBkgColor": "#e6007e", "critBorderColor": "#7a004d", "gridColor": "#f3c6e3", "sectionBkgColor": "#fff0f8", "altSectionBkgColor": "#ffffff", "sectionBkgColor2": "#ffe0f2", "todayLineColor": "#e6007e"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "textColor": "#e6007e", "taskBkgColor": "#e6007e", "taskTextColor": "#ffffff", "taskTextLightColor": "#ffffff", "taskTextOutsideColor": "#e6007e", "activeTaskBkgColor": "#ff66c4", "activeTaskBorderColor": "#e6007e", "doneTaskBkgColor": "#7a004d", "doneTaskBorderColor": "#7a004d", "critBkgColor": "#e6007e", "critBorderColor": "#7a004d", "gridColor": "#f3c6e3", "sectionBkgColor": "#fff0f8", "altSectionBkgColor": "#ffffff", "sectionBkgColor2": "#ffe0f2", "todayLineColor": "#e6007e"}}}%%
 gantt
     title Fictional sleeve operations
     dateFormat YYYY-MM-DD
